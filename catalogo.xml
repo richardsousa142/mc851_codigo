@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+  <livro id="101" categoria="programacao">
+    <titulo>Entendendo Estruturas de Dados</titulo>
+    <autor>Ana Silva</autor>
+    <ano>2025</ano>
+    <preco moeda="BRL">79.90</preco>
+  </livro>
+  <livro id="102" categoria="banco-de-dados">
+    <titulo>SQL na Prática</titulo>
+    <autor>Carlos Souza</autor>
+    <ano>2024</ano>
+    <preco moeda="BRL">64.50</preco>
+  </livro>
+</catalogo>

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Saídas dos scripts de teste
+catalogo.json
+evento.json
+nota.json
+perfil_consulta.html
+perfil_consulta.json
+perfil_dois_ramos.html
+perfil_dois_ramos.json
